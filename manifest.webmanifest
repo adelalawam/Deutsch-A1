@@ -1,0 +1,19 @@
+{
+  "name": "Deutsch A1 – 12 Prüfungen",
+  "short_name": "Deutsch A1",
+  "description": "Interaktive Deutsch-A1-Prüfungen mit 12 Kapiteln.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7f4",
+  "theme_color": "#10251d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
